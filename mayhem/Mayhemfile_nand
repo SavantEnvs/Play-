@@ -1,0 +1,9 @@
+project: savantenvs/play
+target: nand
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/nand/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_nand
+    libfuzzer: true
+    timeout: 5

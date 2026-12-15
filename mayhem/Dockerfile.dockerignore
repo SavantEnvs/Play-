@@ -1,0 +1,4 @@
+# Keep .git (the image must carry the full branch history). Drop only local build output.
+mayhem/build
+/fuzz_*
+ctrf-report.json

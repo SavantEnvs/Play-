@@ -1,0 +1,9 @@
+project: savantenvs/play
+target: isz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/isz/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_isz
+    libfuzzer: true
+    timeout: 5

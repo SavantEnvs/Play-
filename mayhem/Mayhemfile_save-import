@@ -1,0 +1,9 @@
+project: savantenvs/play
+target: save-import
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/save-import/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_save_import
+    libfuzzer: true
+    timeout: 5

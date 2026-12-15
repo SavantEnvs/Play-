@@ -1,0 +1,9 @@
+project: savantenvs/play
+target: cso
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cso/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cso
+    libfuzzer: true
+    timeout: 5

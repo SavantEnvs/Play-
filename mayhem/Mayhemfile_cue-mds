@@ -1,0 +1,9 @@
+project: savantenvs/play
+target: cue-mds
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cue-mds/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cue_mds
+    libfuzzer: true
+    timeout: 5

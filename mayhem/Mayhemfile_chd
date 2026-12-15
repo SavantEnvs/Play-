@@ -1,0 +1,9 @@
+project: savantenvs/play
+target: chd
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/chd/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_chd
+    libfuzzer: true
+    timeout: 5

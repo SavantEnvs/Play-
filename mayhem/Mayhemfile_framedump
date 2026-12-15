@@ -1,0 +1,9 @@
+project: savantenvs/play
+target: framedump
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/framedump/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_framedump
+    libfuzzer: true
+    timeout: 5
